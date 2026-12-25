@@ -24,3 +24,27 @@ INSERT INTO sales VALUES (1009, '2024-03-12', 204, 303, 'Monitor 4K 27"',     'C
 INSERT INTO sales VALUES (1010, '2024-03-20', 205, 304, 'Teclado Mecánico',   'Accesorios',  4,   95.00,  380.00);
 
 
+-- ══════════════════════════════════════════
+-- TechStore — Consultas Básicas SELECT
+-- Autor: Crudo, Nehuén Valentín
+-- Fecha: 25/12/2026
+-- ══════════════════════════════════════════
+
+-- Consulta 1: Exploración general de la tabla sales
+-- [Tu consulta aquí]
+
+SELECT * from sales;
+
+//* El "*" indica que necesitamos tomar toda la información de la
+tabla, por tanto llamamos a todas las columnas de la misma *//.
+
+
+-- Consulta 2: Selección de columnas específicas para finanzas
+-- [Tu consulta aquí]
+
+SELECT customer_id, product_id, total_amount from sales; 
+
+-- Consulta 3: Selección con alias en español para stakeholders
+-- [Tu consulta aquí]
+
+SELECT order_date AS fecha_pedido, product_name AS nombre_producto, quantity AS cantidad_unidades from sales;
